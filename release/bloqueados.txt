@@ -1,3 +1,3 @@
-serie=20261225221529
-equipos=
-firma=h55iDlM8iYXhl9PbNG0KgX7+2UR6U5G+293P4CjcT4xF08CSFzVKRUwHXwf3+dtifug0i1p7bE+f/YAnF7QlZQ==
+serie=20261225223536
+equipos=1747e36ceaddcaa9193d94a1c433fed2
+firma=URrwXuO6jVD2a70VS3GZpoIrlIA8cbCQncqrpkpMmEaXkHjDdsncP86eqXy+ExzpLTCkamOZl1ViF2y/fEQMIA==
