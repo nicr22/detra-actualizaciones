@@ -1,3 +1,5 @@
-serie=20261225224656
-equipos=1747e36ceaddcaa9193d94a1c433fed2
-firma=C/TpQQFfNs9pgva72D22OB+YmiWsoCbNgv83ZLQzd6lHub053HiNctxQ1zSYl76da0Ab+6YyX7WpINgHEFljbw==
+serie=20261225234350
+equipos=
+firma=cZkCzTtvpxq+t2r9Tqz0v6JNS6A7JRd2FfZnV/IoycWiO61Bs2WkSauHkHG6zBLdJYBTVQv2yRCzMIPhAm8C5w==
+licencias=436c1fca4bb5396bb81ac0f0d5152175
+firma2=ffRlFbWl3fFPptgnqqfxn++LfGSTsUzes2LyMS4p7zMx03pfdJFc94XUbiT5QwKVpzxKdGU0gFJR2vnHNsLmYQ==
